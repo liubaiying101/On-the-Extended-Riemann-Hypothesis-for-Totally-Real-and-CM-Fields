@@ -1,3 +1,15 @@
-# The-Riemann-Hypothesis-for-Dedekind-Zeta-Functions-of-Totally-Real-and-CM-Fields
+# On the Generalized Riemann Hypothesis for Totally Real and CM Fields
 
-We prove the Riemann hypothesis for Dedekind zeta functions of totally real and CM fields. Given a totally real or CM number field F, we embed its Galois closure into a fixed CM field K that is Galois over Q. For each sufficiently large integer x, we choose a prime d ∈[x/2,x] and construct an auxiliary CM field E depending on K, x, and d. Applying two covolume bounds to the same tuple of automorphic forms over E and comparing the resulting inequalities, we obtain an upper bound for a linear combination of centered quadratic-twist prime remainders. Further estimates for the chosen twist yield the one-sided bound R_{ζ_K} (x) ≤C_{K,ε} x^{−1/2+ε} for every ε > 0 and all sufficiently large x, where R_{ζ_K} denotes the centered, integrated prime remainder associated with ζ_K. A Mellin transform argument then rules out zeros of ζ_K to the right of the critical line. Together with the functional equation, this establishes the Riemann hypothesis for ζ_K. The corresponding result for ζ_F follows from the holomorphy of the quotient ζ_K(s)/ζ_F(s), since K/F is a Galois extension.
+We prove the Riemann hypothesis for the Dedekind zeta function of every totally real or
+CM field. We compare upper and lower covolume bounds on the same automorphic family
+over an auxiliary CM field. The comparison gives a one-sided bound for a centered prime
+remainder.
+
+Artin formalism gives zero- and pole-freeness off the critical line in the open strip for
+Artin factors with a totally real or CM splitting field. For a finite-order Hecke character over
+a totally real or CM field, we characterize when the cyclic extension cut out by the character
+is itself totally real or CM. This gives GRH for the characters satisfying that condition
+and for their imaginary norm twists. Over Q, the Dirichlet theorem and the norm-shift
+identity give GRH for every continuous unitary Hecke character. We also obtain a critical-
+line result for unitary Weil representations with finite projective image under conditions on
+their determinant and splitting field.
