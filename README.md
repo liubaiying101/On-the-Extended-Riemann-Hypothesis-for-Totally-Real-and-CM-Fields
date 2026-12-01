@@ -1,6 +1,6 @@
-# On the Generalized Riemann Hypothesis for Totally Real and CM Fields
+# On the Extended Riemann Hypothesis for Totally Real and CM Fields
 
-We prove the Riemann hypothesis for the Dedekind zeta function of every totally real or
+We prove the Extended Riemann hypothesis for the Dedekind zeta function of every totally real or
 CM field. We compare upper and lower covolume bounds on the same automorphic family
 over an auxiliary CM field. The comparison gives a one-sided bound for a centered prime
 remainder.
