@@ -13,3 +13,5 @@ and for their imaginary norm twists. Over Q, the Dirichlet theorem and the norm-
 identity give GRH for every continuous unitary Hecke character. We also obtain a critical-
 line result for unitary Weil representations with finite projective image under conditions on
 their determinant and splitting field.
+
+Lean formalization of this work has been undertaken here: https://github.com/liubaiying101/extended-riemann-hypothesis-totally-real-CM
